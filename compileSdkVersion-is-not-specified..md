@@ -1,0 +1,1 @@
+Bij deze foutmelding de telefoon afsluiten. Vervolgens run je het command "yarn". Hierna start je de emulator opnieuw op door "yarn android" in je command line te zetten. Als het goed is werkt het weer.
