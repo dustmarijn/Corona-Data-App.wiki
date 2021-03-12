@@ -10,7 +10,7 @@ Zoek in (/ios/podfile):
 end`
 
 En vervang het met het volgende:
-`use_flipper!
+`use_flipper! ({'Flipper-Folly'=>'2.3.0'})
   post_install do |installer|
     flipper_post_install(installer)
   end
