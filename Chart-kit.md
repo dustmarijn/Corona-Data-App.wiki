@@ -5,3 +5,5 @@ LineChart,
   ProgressChart,
   ContributionGraph,
   StackedBarChart
+
+multiple lines: https://github.com/indiespirit/react-native-chart-kit/issues/23
